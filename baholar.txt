@@ -1,0 +1,9 @@
+Ali,89
+Vali,71
+Sali,80
+Sardor,85
+fazi,92
+Kamron,88
+Aziz,65
+Jasur,70
+Malika,48

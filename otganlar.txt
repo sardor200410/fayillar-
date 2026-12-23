@@ -1,0 +1,6 @@
+Ali,89
+Vali,71
+Sali,80
+Sardor,85
+fazi,92
+Kamron,88

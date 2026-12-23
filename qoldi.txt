@@ -1,0 +1,3 @@
+Aziz,65
+Jasur,70
+Malika,48
